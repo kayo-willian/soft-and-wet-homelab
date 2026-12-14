@@ -4,7 +4,7 @@
 
 # Soft & Wet
 
-[Português (Brasil)](README.pt-BR.md) · [Documentation](docs/README.md) · [Home](README.md)
+[Português (Brasil)](README.pt-BR.md) · [Documentation](docs/README.md) · [Lab overview](#the-experiment)
 
 **A real home server built from a nearly obsolete laptop.**
 
